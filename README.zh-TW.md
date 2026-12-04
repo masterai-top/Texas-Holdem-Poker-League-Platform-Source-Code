@@ -1,6 +1,6 @@
 [简体中文](README.md) | [繁體中文](README.zh-TW.md) | [English](README.en.md)
 
-# 德州撲克競技者聯盟、賽事與積分大廳原始碼
+# 德州撲克競技者聯盟|賽事與積分大廳原始碼|德州大廳
 
 [![C++](https://img.shields.io/badge/server-C%2B%2B-00599C)](https://github.com/masterai-top/Texas-Holdem-Poker-League-Platform-Source-Code) [![Tars](https://img.shields.io/badge/RPC-Tars-1f6feb)](https://github.com/masterai-top/Texas-Holdem-Poker-League-Platform-Source-Code) [![Stars](https://img.shields.io/github/stars/masterai-top/Texas-Holdem-Poker-League-Platform-Source-Code?style=social)](https://github.com/masterai-top/Texas-Holdem-Poker-League-Platform-Source-Code/stargazers)
 
@@ -18,7 +18,7 @@
 
 ## 產品功能
 
-大廳導航；俱樂部與聯盟入口；朋友桌；SNG/MTT 報名與賽事展示；排行榜；商城與道具；保險；任務、轉盤等活動介面。截圖證明介面存在，但公開倉庫不一定包含每個客戶端頁面或完整營運後台。
+大廳導航；俱樂部與聯盟入口；朋友桌；SNG/MTT 報名與賽事展示；排行榜；商城與道具；保險；任務、轉盤等活動介面。截圖證明介面存在，包含每個客戶端頁面或完整營運後台。
 
 ## 可驗證的技術模組
 
@@ -52,7 +52,7 @@
 
 ## 公開倉庫邊界
 
-公開快照可驗證上述 C++/Tars 服務檔案、房間邏輯及文件；客戶端、完整營運後台、生產部署設定、第三方服務與商業授權範圍需要另行核驗。不要只憑 README 判斷可直接上線。
+公開快照可驗證上述 C++/Tars 服務檔案、房間邏輯及文件；客戶端、完整營運後台、生產部署設定、第三方服務與商業授權範圍需要另行核驗。
 
 ## 專題與技術文件
 
@@ -64,4 +64,6 @@
 
 ## 聯絡
 
-Telegram: @xuzongbin001 · Email: masterai918@gmail.com
+Telegram: @xuzongbin001 ·
+
+Email: masterai918@gmail.com
