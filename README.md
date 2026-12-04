@@ -1,6 +1,6 @@
 [简体中文](README.md) | [繁體中文](README.zh-TW.md) | [English](README.en.md)
 
-# 德州扑克竞技者联盟、赛事与积分大厅源码
+# 德州扑克竞技者联盟|赛事与积分大厅源码|德州大厅
 
 [![C++](https://img.shields.io/badge/server-C%2B%2B-00599C)](https://github.com/masterai-top/Texas-Holdem-Poker-League-Platform-Source-Code) [![Tars](https://img.shields.io/badge/RPC-Tars-1f6feb)](https://github.com/masterai-top/Texas-Holdem-Poker-League-Platform-Source-Code) [![Stars](https://img.shields.io/github/stars/masterai-top/Texas-Holdem-Poker-League-Platform-Source-Code?style=social)](https://github.com/masterai-top/Texas-Holdem-Poker-League-Platform-Source-Code/stargazers)
 
@@ -52,7 +52,7 @@
 
 ## 公开仓库边界
 
-公开快照可验证上述 C++/Tars 服务文件、房间逻辑及文档；客户端、完整运营后台、生产部署配置、第三方服务和商业授权范围需要另行核验。不要仅凭 README 判断可以直接上线。
+公开快照可验证上述 C++/Tars 服务文件、房间逻辑及文档；客户端、完整运营后台、生产部署配置、第三方服务和商业授权范围需要另行核验。
 
 ## 专题与技术文档
 
@@ -64,4 +64,6 @@
 
 ## 联系
 
-Telegram: @xuzongbin001 · Email: masterai918@gmail.com
+Telegram: @xuzongbin001 ·
+
+Email: masterai918@gmail.com
